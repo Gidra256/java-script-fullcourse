@@ -10,55 +10,60 @@
 <body>
     <p>Rock Paper Scissors Game</p>
     <button onclick="
-
-        const computerChoice = playGame();
-
-        let result = '';
-        if (computerChoice === 'Rock') {
-            result ='Tie';
-        } else if (computerChoice === 'Paper') {
-            result = 'You lose';
-        } else {
-            result = 'You win';
-        }
-        alert(`You picked rock. Computer picked ${computerChoice}. ${result}`);
+        playGame('Rock');
     ">Rock</button>
 
     <button onclick="
-        
-        const computerChoice = playGame();
-
-        let result1 = '';
-        if (computerChoice === 'Rock') {
-            result1 ='You win';
-        } else if (computerChoice === 'Paper') {
-            result1 = 'Tie';
-        } else {
-            result1 = 'You lose';
-        }
-        alert(`You picked paper. Computer picked ${computerChoice}. ${result1}`);
+        playGame('Paper'); 
     ">Paper</button>
 
     <button onclick="
-   
-        const computerChoice = playGame();
-
-        let result2 = '';
-        if (computerChoice === 'Rock') {
-            result2 ='You lose';
-        } else if (computerChoice === 'Paper') {
-            result2 = 'Tie';
-        } else {
-            result2 = 'You win';
-        }
-        alert(`You picked scissors. Computer picked ${computerChoice}. ${result2}`);
+        playGame('Scissors'); 
     ">Scissors</button>
 
     <script>
 
 
 
-        function playGame() {
+
+        function playGame(playerChoice) {
+
+            const computerChoice = pickComputerMove();
+
+            if (playerChoice === 'Rock') {
+                let result = '';
+                if (computerChoice === 'Rock') {
+                    result = 'Tie';
+                } else if (computerChoice === 'Paper') {
+                    result = 'You lose';
+                } else {
+                    result = 'You win';
+                }
+                alert(`You picked rock. Computer picked ${computerChoice}. ${result}`);
+            } else if (playerChoice === 'Paper') {
+                let result1 = '';
+                if (computerChoice === 'Rock') {
+                    result1 = 'You win';
+                } else if (computerChoice === 'Paper') {
+                    result1 = 'Tie';
+                } else {
+                    result1 = 'You lose';
+                }
+                alert(`You picked paper. Computer picked ${computerChoice}. ${result1}`);
+            } else if (playerChoice === 'Scissors') {
+                let result2 = '';
+                if (computerChoice === 'Rock') {
+                    result2 = 'You lose';
+                } else if (computerChoice === 'Paper') {
+                    result2 = 'Tie';
+                } else {
+                    result2 = 'You win';
+                }
+                alert(`You picked scissors. Computer picked ${computerChoice}. ${result2}`);
+            }
+
+        }
+        function pickComputerMove() {
             const randomNumber1 = Math.random();
 
             let computerChoice = '';
@@ -74,7 +79,6 @@
 
 
             return computerChoice;
-
         }
     </script>
 </body>
