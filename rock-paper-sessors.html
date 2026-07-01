@@ -30,11 +30,11 @@
         if (computerChoice === 'Rock') {
             result ='Tie';
         } else if (computerChoice === 'Paper') {
-            result = 'You win';
-        } else {
             result = 'You lose';
+        } else {
+            result = 'You win';
         }
-        console.log('Result:', result);
+        alert(`You picked rock. Computer picked ${computerChoice}. ${result}`);
     ">Rock</button>
 
     <button onclick="
@@ -52,13 +52,13 @@
 
         let result1 = '';
         if (computerChoice1 === 'Rock') {
-            result1 ='You lose';
+            result1 ='You win';
         } else if (computerChoice1 === 'Paper') {
             result1 = 'Tie';
         } else {
-            result1 = 'You win';
+            result1 = 'You lose';
         }
-        console.log('Result:', result1);
+        alert(`You picked paper. Computer picked ${computerChoice1}. ${result1}`);
     ">Paper</button>
 
     <button onclick="
@@ -81,7 +81,7 @@
         } else {
             result2 = 'You win';
         }
-        console.log('Result:', result2);
+        alert(`You picked scissors. Computer picked ${computerChoice2}. ${result2}`);
     ">Scissors</button>
 
     <script>
