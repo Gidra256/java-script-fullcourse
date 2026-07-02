@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson 7 Exercise</title>
+</head>
+
+<body>
+    <script>
+        /*
+        function greet(name = "hi there") {
+            console.log(`Hello ${name}, welcome to the lesson 7 exercise!`);
+        }
+
+        greet();
+        greet("Simon");
+        greet("Gideon");
+
+        */
+        /*
+        function convertToFahrenheit(celsius) {
+            return (celsius * 9 / 5) + 32;
+        }
+
+        // Example usage:
+        console.log(convertToFahrenheit(25)); // 77
+
+        function convertToCelsius(fahrenheit) {
+            return (fahrenheit - 32) * 5 / 9;
+        }
+
+        console.log(convertToCelsius(86)); // 30
+
+        function convertTemperature(value, unit) {
+            if (unit === 'C') {
+                return convertToFahrenheit(value);
+            } else if (unit === 'F') {
+                return convertToCelsius(value);
+            } else {
+                throw new Error("Invalid unit. Use 'C' for Celsius or 'F' for Fahrenheit.");
+            }
+        }
+
+        console.log(`${convertTemperature(25, 'C')}C`); // 77
+        console.log(`${convertTemperature(86, 'F')}F`); // 30
+        */
+
+        function convertLength(length, from, to) {
+            const conversionRates = {
+                miles: 1,
+                kilometers: 1.6,
+                ft: 5280,
+            }
+
+            if (from === to) {
+                return length;
+            }
+
+            const fromRate = conversionRates[from];
+            const toRate = conversionRates[to];
+
+            if (!fromRate || !toRate) {
+                throw new Error("Invalid unit. Use 'miles' or 'kilometers'.");
+            }
+
+            return (length / fromRate) * toRate;
+        }
+
+        console.log(`${convertLength(50, 'miles', 'kilometers')} km`); // 80
+        console.log(`${convertLength(32, 'kilometers', 'miles')} miles`); // 20
+        console.log(`${convertLength(50, 'kilometers', 'kilometers')} km`); // 50
+        console.log(`${convertLength(5280, 'ft', 'miles')} miles`); // 1
+        console.log(`${convertLength(5, 'miles', 'ft')} ft`); // 5280   
+        console.log(`${convertLength(5, 'kilometers', 'ft')} ft`); // 5
+    </script>
+</body>
+
+</html>
