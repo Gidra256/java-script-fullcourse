@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objects</title>
+</head>
+
+<body>
+    <script>
+        /*
+        const product = {
+            name: "Laptop",
+            price: 1200,
+
+        };
+
+        console.log(product);
+        console.log(product.name);
+        console.log(product.price);
+
+        product.name = "gaming Laptop";
+        console.log(product.name);
+
+        product.newProperty = true;
+        console.log(product);
+
+        delete product.newProperty;
+        console.log(product);
+        */
+
+        /*
+        const product2 = {
+            name: "shirt",
+            price: 20,
+            "delivery-time": "2 days",
+            rating: {
+                stars: 4.5,
+                count: 87
+            },
+
+            fun: function function1() {
+                console.log("this is a function inside an object");
+            }
+        };
+
+        console.log(product2);
+        console.log(product2.name);
+        console.log(product2["price"]);
+        console.log(product2["delivery-time"]);
+
+        console.log(product2.rating.count);
+        product2.fun();
+
+        console.log(typeof console.log);
+
+        console.log(JSON.stringify(product2));
+        */
+
+        /*
+        console.log('Hello'.length);
+
+        console.log('hello'.toUpperCase());
+
+        const object1 = {
+            message: "hello",
+        }
+
+        object1.message = 'gideon good job';
+        console.log(object1.message);
+
+        const object4 = {
+            message: "hello",
+        }
+        */
+
+        //const message = object4.message;
+        /*
+                const { message, price } = object4;
+        
+                console.log(message);
+                console.log(price);
+        
+                const object5 = {
+                    //message: message,
+                    message,
+                    method() {
+                        console.log('method');
+                    }
+                }
+        
+                console.log(object5);
+        
+                object5.method();
+          */
+
+        //Assignment
+        /*
+        const basketball = {
+            name: "basketall",
+            price: 2095,
+            "delivery time": "2 days",
+
+
+        }
+        console.log(basketball.name);
+        console.log(basketball.price);
+        console.log(basketball["delivery time"]);
+        basketball.price = 5000
+
+        console.log(basketball.price);
+        */
+
+        const product1 = {
+            name: "football",
+            price: 5000,
+        }
+
+        const product2 = {
+            name: "football",
+            price: 5000,
+        }
+
+        function comparePrice(product1, product2) {
+
+            if (product1.price > product2.price) {
+                console.log(`${product1.name} is more expensive than ${product2.name}`);
+            } else if (product1.price < product2.price) {
+                console.log(`${product1.name} is cheaper than ${product2.name}`);
+            } else {
+                console.log(`${product1.name} and ${product2.name} have the same price`);
+            }
+
+
+
+        }
+
+        function isSameProduct(product1, product2) {
+            if (product1.name === product2.name && product1.price === product2.price) {
+                console.log("Both products are the same");
+            } else {
+                console.log("The products are different");
+            }
+        }
+        comparePrice(product1, product2);
+        isSameProduct(product1, product2);
+
+
+
+    </script>
+</body>
+
+</html>
