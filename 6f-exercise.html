@@ -8,22 +8,35 @@
 </head>
 
 <body>
+
+    <h1>Coin Flip Game</h1>
+    <button onclick="playGame('Heads')">heads</button>
+
+
+    <button onclick="playGame('Tails')">tails</button>
+
     <script>
-        let randomNumber = Math.random();
 
-        let result = "";
-        if (randomNumber < 0.5) {
-            result = "Heads";
-        } else {
-            result = "Tails";
+        let score = {
+            wins: 0,
+            losses: 0
+        };
+
+        function playGame(guess) {
+            localStorage.setItem('score', JSON.stringify(score));
+            let randomNumber = Math.random();
+            let result = randomNumber < 0.5 ? "Heads" : "Tails";
+            if (guess === result) {
+                alert("You guessed correctly! It was " + result);
+                score.wins++;
+            } else {
+                alert("Sorry, you guessed wrong. It was " + result);
+                score.losses++;
+            }
+
+            console.log("Wins: " + score.wins + ", Losses: " + score.losses);
         }
 
-        let guess = prompt("Guess the coin flip result: Heads or Tails?");
-        if (guess === result) {
-            alert("You guessed correctly! It was " + result);
-        } else {
-            alert("Sorry, you guessed wrong. It was " + result);
-        }
 
     </script>
 

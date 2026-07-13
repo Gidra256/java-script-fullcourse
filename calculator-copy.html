@@ -77,12 +77,11 @@
     <button onclick="calculation = ''; console.log(calculation);">clear</button>
 
     <script>
-
-
-        let calculation = "";
+        let calculation = localStorage.getItem('calculation') || ''; "";
 
         function updateCalculation(value) {
             calculation += value;
+            localStorage.setItem('calculation', calculation);
             console.log(calculation);
         }
 
